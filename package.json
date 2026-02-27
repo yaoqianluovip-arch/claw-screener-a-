@@ -1,0 +1,36 @@
+{
+  "name": "claw-screener-a股",
+  "version": "1.0.0",
+  "description": "A股股票筛选器 - 技术面+基本面+超短线策略",
+  "type": "module",
+  "scripts": {
+    "build": "bun build:tsc",
+    "build:tsc": "tsc",
+    "dev": "bun run src/screening.ts",
+    "screening": "bun run src/screening.ts",
+    "technical": "bun run src/technicalOnly.ts",
+    "analyze": "bun run src/analyze.ts",
+    "compounder": "bun run src/compoundingMachine.ts",
+    "shortterm": "bun run src/shortterm.ts",
+    "shortterm:limitup": "bun run src/shortterm.ts --mode=limitup",
+    "shortterm:dragon": "bun run src/shortterm.ts --mode=dragon",
+    "shortterm:capital": "bun run src/shortterm.ts --mode=capital",
+    "shortterm:emotion": "bun run src/shortterm.ts --mode=emotion",
+    "shortterm:event": "bun run src/shortterm.ts --mode=event",
+    "watchlist:add": "bun run src/watchList.ts add",
+    "watchlist:remove": "bun run src/watchList.ts remove",
+    "watchlist:list": "bun run src/watchList.ts list"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "sql.js": "^1.14.0",
+    "bun": "^1.3.1"
+  },
+  "devDependencies": {
+    "@types/sql.js": "^1.4.9",
+    "typescript": "^5.7.3"
+  },
+  "engines": {
+    "bun": ">=1.3.1"
+  }
+}
